@@ -10,7 +10,7 @@
 export const projects = [
   {
     id: 1,
-    title: 'Automated football blogging platform',
+    title: 'Automated Football Blogging Platform Using n8n Workflow Automation',
     image: '/images/projects/N8N.png',
     description:
       'A modern, automated football blogging platform that uses Artificial Intelligence to stay updated with the latest trending stories. This project replaces manual content creation with an autonomous pipeline that fetches, analyzes, and publishes news every morning.',
