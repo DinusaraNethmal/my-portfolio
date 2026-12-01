@@ -10,23 +10,6 @@
 export const projects = [
   {
     id: 1,
-    title: 'Plant Disease Detection',
-    image: '/images/projects/Screenshot 2025-11-13 184256.png',
-    description:
-      'A Flask-based web app using a CNN model to detect plant diseases from leaf images. Built with Python, TensorFlow, and PlantVillage dataset for accurate, real-time predictions. AI for smart agriculture.',
-    technologies: ['Python', 'Flask', 'FastAPI', 'Keras', 'HTML', 'CSS'],
-    github: 'https://github.com/DinusaraNethmal/Plant-Disease-Detection',
-    demo: '',
-    status: 'completed',
-    category: 'AI',
-    features: [
-      'Upload a plant image and get instant predictions',
-      'Shows disease name and confidence level',
-      'Simple and clean user interface',
-    ],
-  },
-  {
-    id: 2,
     title: 'Automated football blogging platform',
     image: '/images/projects/N8N.png',
     description:
@@ -42,6 +25,23 @@ export const projects = [
       'Real-time News: Integrates with NewsAPI to fetch global football headlines.',
       'MERN Stack: Robust architecture using MongoDB, Express, React, and Node.js.',
       'Smart Content: Uses Google Gemini 1.5 Pro to generate engaging, human-like fan commentary.',
+    ],
+  },
+  {
+    id: 2,
+    title: 'Plant Disease Detection',
+    image: '/images/projects/Screenshot 2025-11-13 184256.png',
+    description:
+      'A Flask-based web app using a CNN model to detect plant diseases from leaf images. Built with Python, TensorFlow, and PlantVillage dataset for accurate, real-time predictions. AI for smart agriculture.',
+    technologies: ['Python', 'Flask', 'FastAPI', 'Keras', 'HTML', 'CSS'],
+    github: 'https://github.com/DinusaraNethmal/Plant-Disease-Detection',
+    demo: '',
+    status: 'completed',
+    category: 'AI',
+    features: [
+      'Upload a plant image and get instant predictions',
+      'Shows disease name and confidence level',
+      'Simple and clean user interface',
     ],
   },
   {
